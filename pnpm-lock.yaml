@@ -230,7 +230,7 @@ importers:
         version: 26.7.2(typescript@7.0.2)
       ioredis:
         specifier: ^6.0.0
-        version: 6.1.0
+        version: 6.1.1
       js-sha256:
         specifier: ^1.0.0
         version: 1.1.0
@@ -1874,8 +1874,8 @@ packages:
   inline-style-parser@0.2.7:
     resolution: {integrity: sha512-Nb2ctOyNR8DqQoR0OwRG95uNWIC0C1lCgf5Naz5H6Ji72KZ8OcFZLz2P5sNgwlyoJ8Yif11oMuYs5pBQa86csA==}
 
-  ioredis@6.1.0:
-    resolution: {integrity: sha512-0ooWUoxEiWEcCA0FFBsmCnYHnjiFgWPQwA144NxpQzLIVkW20JUjAoKtMg+7spFn+6OAI68XwpcLcGKW5xe4UA==}
+  ioredis@6.1.1:
+    resolution: {integrity: sha512-aLLXoW/hhTysX3B2DFhVRZSaJ2J58xWDh7Z96Eyvph8sYQI7TBTzQ2emR7dqdHO+2+JpfVJut5zaXHYFJQRhVQ==}
     engines: {node: '>=20.0.0'}
 
   is-alphabetical@2.0.1:
@@ -4248,7 +4248,7 @@ snapshots:
 
   inline-style-parser@0.2.7: {}
 
-  ioredis@6.1.0:
+  ioredis@6.1.1:
     dependencies:
       '@ioredis/commands': 2.4.0
       debug: 4.4.3
